@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registrar Incidencia</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Registrar Incidencia</h1>
+    </header>
+    <div class="container">
+        <form onsubmit="registrarIncidencia(event)">
+            <input type="date" required>
+            <input type="text" placeholder="Título" required>
+            <select required>
+                <option value="">Tipo de incidencia</option>
+                <option>Accidente</option>
+                <option>Pelea</option>
+                <option>Robo</option>
+                <option>Desastre</option>
+            </select>
+            <textarea placeholder="Descripción" required></textarea>
+            <input type="text" placeholder="Provincia" required>
+            <input type="text" placeholder="Municipio" required>
+            <input type="text" placeholder="Barrio" required>
+            <input type="number" placeholder="Muertos">
+            <input type="number" placeholder="Heridos">
+            <input type="number" placeholder="Pérdida estimada RD$">
+            <input type="file">
+            <button type="submit">Registrar</button>
+        </form>
+    </div>
+    <script src="js/funciones.js"></script>
+</body>
+</html>
